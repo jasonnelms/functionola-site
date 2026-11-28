@@ -130,3 +130,48 @@
 .roadmap-footnote{max-width:980px;border-left:3px solid #cf758e;padding-left:16px;color:#6d544b;font-size:.77rem;line-height:1.6;margin:26px 0 0}
 @media(max-width:850px){.roadmap-grid{grid-template-columns:1fr;gap:12px}.roadmap-grid article{padding:23px 24px}.roadmap-number{margin-bottom:13px}.roadmap-grid h3{font-size:1.3rem}.roadmap-heading{margin-bottom:27px}}
 @media(max-width:600px){.roadmap-heading h2{font-size:clamp(2.35rem,9vw,3.2rem)}.roadmap-grid article{border-radius:17px}.roadmap-footnote{font-size:.73rem}}
+
+/* 2026 FunctioNola packaging refresh: mountain identity and six-piece catalog */
+.brand-logo{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:0;line-height:1;letter-spacing:-.075em;flex-shrink:0}
+.brand-logo .mountain-mark{width:76px;height:22px;color:#51291c;display:block;flex-shrink:0;margin-bottom:-1px}
+.brand-logo .logo-text{display:block!important;color:#51291c!important;font-size:clamp(1.48rem,2.35vw,2rem);font-weight:900;white-space:nowrap}
+.brand-logo .logo-text b{color:#ed6389;font-weight:900}
+.brand-logo.footer-logo{align-items:flex-start}
+.brand-logo.footer-logo .mountain-mark{margin-left:55px}
+.brand-logo#checkout-home .mountain-mark{width:67px}
+.hero-collage{position:relative;aspect-ratio:1.27;transform:rotate(0deg);border-radius:25px;border:7px solid #f3d9ca;background:radial-gradient(ellipse at 50% 80%,#f1cdbf 0,#ffe8e8 52%,#fff4e9 100%);isolation:isolate;box-shadow:var(--shadow)}
+.hero-collage:before{content:"";position:absolute;inset:auto -2% 12%;height:56%;background:#efa7b6;opacity:.45;clip-path:polygon(0 60%,10% 42%,18% 53%,34% 13%,45% 44%,58% 22%,70% 47%,82% 19%,100% 62%,100% 100%,0 100%);z-index:0}
+.hero-collage .hero-pack{position:absolute!important;width:auto;height:auto;max-width:none;aspect-ratio:auto;object-fit:contain;object-position:center;mix-blend-mode:normal;transform:none!important;filter:drop-shadow(0 7px 9px rgba(64,36,24,.17))}
+.hero-collage .hero-pouch{top:0%;width:47%;height:68%;z-index:1}
+.hero-collage .hero-maple{left:9%}
+.hero-collage .hero-chocolate{right:7%}
+.hero-collage .hero-box{top:40%;height:44%;width:37%;z-index:2}
+.hero-collage .hero-maple-box{left:-2%}
+.hero-collage .hero-chocolate-box{right:-2%}
+.hero-collage .hero-bar{bottom:-2%;width:51%;height:25%;z-index:3}
+.hero-collage .hero-maple-bar{left:1%}
+.hero-collage .hero-chocolate-bar{right:1%}
+.hero-graphic:has(.hero-collage) .hero-stamp,.hero-graphic:has(.hero-collage) .pink-orb{display:none}
+.product-image{background:#f7e1db!important}
+.product-card.chocolate .product-image{background:#eed1d0!important}
+.product-image img{mix-blend-mode:normal}
+.product-image:has(img.box-image) img{width:95%;height:100%;max-width:95%;transform:none}
+.product-image:has(img.box-image):hover img{transform:scale(1.04)}
+.product-card .product-image:has(img.bar-image) img{transform:none}
+.product-card .product-image:has(img.bar-image):hover img{transform:scale(1.04)}
+.shop-toolbar .filter{white-space:nowrap}
+@media(max-width:760px){
+ .brand-logo .logo-text{font-size:clamp(1.37rem,6vw,1.72rem)}
+ .brand-logo .mountain-mark{width:63px;height:18px}
+ .hero-collage{aspect-ratio:1.28}
+ .hero-collage .hero-pouch{height:68%}
+ .hero-collage .hero-box{height:44%}
+ .shop-toolbar{gap:7px}
+ .shop-toolbar .filter{font-size:.73rem;padding:8px 12px}
+}
+@media(max-width:390px){
+ .brand-logo .logo-text{font-size:1.32rem}
+ .brand-logo .mountain-mark{width:55px;height:16px}
+ .shop-toolbar .filter{font-size:.69rem;padding:8px 10px}
+ .hero-collage{border-width:4px}
+}

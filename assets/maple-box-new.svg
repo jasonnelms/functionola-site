@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 680" role="img" aria-label="FunctioNola Maple Pecan four bar box design"><defs><filter id="shadow"><feDropShadow dx="1" dy="15" stdDeviation="13" flood-color="#532b24" flood-opacity=".22"/></filter><linearGradient id="face" x1="0" x2="1"><stop stop-color="#ead1c4"/><stop offset=".08" stop-color="#fff3eb"/><stop offset=".92" stop-color="#fff0e9"/><stop offset="1" stop-color="#e6b8b8"/></linearGradient></defs>
+<g filter="url(#shadow)"><path d="M110 135 168 96 544 120 544 586 489 615 110 585Z" fill="#52271f" stroke="#682f26" stroke-width="3"/>
+<path d="M110 135 489 154 489 615 110 585Z" fill="url(#face)" stroke="#d8aea4" stroke-width="3"/>
+<path d="M489 154 544 120 544 586 489 615Z" fill="#643023"/>
+<path d="M110 135 168 96 544 120 489 154Z" fill="#e7c5ba"/>
+<path d="M110 468 161 437 215 456 274 416 341 459 391 429 447 453 489 439V615L110 585Z" fill="#f39ab0"/>
+<path d="M110 504 161 460 215 486 274 442 341 485 391 452 447 480 489 466V615L110 585Z" fill="#f8cad1"/>
+<path d="M110 535 161 506 215 524 274 489 341 525 391 494 447 525 489 499V615L110 585Z" fill="#7a352a"/>
+<g transform="translate(140,280) scale(.89)"><path d="M0 22 32 7 54 15 74 0 102 20 84 15 74 8 66 17 55 14 33 13 16 22Z" fill="#3d1a16"/></g>
+<g transform="translate(148 236) scale(0.74)"><g transform="translate(77 -38) scale(1.05)"><path d="M0 22 32 7 54 15 74 0 102 20 84 15 74 8 66 17 55 14 33 13 16 22Z" fill="#3d1a16"/></g><text x="0" y="32" font-family="Georgia,serif" font-weight="900" font-size="44" letter-spacing="-2" fill="#4b2119">Functio</text><text x="157" y="32" font-family="Georgia,serif" font-weight="900" font-size="44" letter-spacing="-2" fill="#f47c9d">Nola</text></g>
+<text x="300" y="283" font-family="Arial,sans-serif" font-size="18" font-weight="900" text-anchor="middle" fill="#3d1a16">PROTEIN GRANOLA BARS</text>
+<path d="M160 309 Q286 288 453 306 L454 392 151 387Z" fill="#f6a6b8"/>
+<text x="299" y="362" text-anchor="middle" font-size="35" font-weight="900" font-family="Arial,sans-serif" fill="#3d1a16">MAPLE PECAN</text>
+<path d="M151 417 Q303 403 448 420" stroke="#f6c9d2" stroke-width="10" fill="none"/>
+<text x="301" y="453" font-family="Arial,sans-serif" font-size="17" font-weight="800" text-anchor="middle" fill="#3d1a16">FOUR BARS. ALL THE CRUNCH.</text>
+<rect x="130" y="516" width="93" height="62" rx="10" fill="#4e211a"/>
+<text x="176" y="558" font-size="38" font-family="Arial,sans-serif" font-weight="900" fill="#fff2ea" text-anchor="middle">4</text>
+<text x="176" y="575" font-size="12" font-family="Arial,sans-serif" font-weight="800" fill="#fff2ea" text-anchor="middle">BARS</text>
+<text transform="translate(520 354) rotate(90)" font-size="16" font-family="Arial,sans-serif" font-weight="900" text-anchor="middle" fill="#fff2ec">FUNCTION MEETS FLAVOR</text>
+</g></svg>
