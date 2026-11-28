@@ -175,3 +175,16 @@
  .shop-toolbar .filter{font-size:.69rem;padding:8px 10px}
  .hero-collage{border-width:4px}
 }
+
+/* Optimized photographic pack shots: transparent WebP cutouts */
+.product-image img[src$="-photo.webp"],
+.quick-image img[src$="-photo.webp"],
+.cart-thumb img[src$="-photo.webp"],
+.checkout-line img[src$="-photo.webp"]{mix-blend-mode:normal;object-fit:contain}
+.product-image{background:linear-gradient(145deg,#fff2ec,#f4d8d2)!important}
+.product-card.chocolate .product-image{background:linear-gradient(145deg,#fff0e9,#f2d2d2)!important}
+.product-image img[src$="-photo.webp"]{filter:drop-shadow(0 10px 8px rgba(91,46,34,.14))}
+.product-card .product-image:has(img.bar-image) img[src$="-photo.webp"]{max-width:100%;height:auto}
+.hero-collage .hero-pack[src$="-photo.webp"]{object-fit:contain;filter:drop-shadow(0 8px 8px rgba(73,37,26,.2));mix-blend-mode:normal}
+.highlight-art img[src$="-photo.webp"]{filter:drop-shadow(0 20px 14px rgba(58,30,21,.18))}
+@media(max-width:600px){.product-image img[src$="-photo.webp"]{max-height:96%}}
